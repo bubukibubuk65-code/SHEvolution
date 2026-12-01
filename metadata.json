@@ -1,0 +1,6 @@
+{
+  "name": "SHEVOLUTION",
+  "description": "Her Safety. Her Voice. Her Revolution. Supporting women and girls in Ethiopia to discover support services and find alternative pathways when a first option is unavailable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
